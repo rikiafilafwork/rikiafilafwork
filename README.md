@@ -68,9 +68,9 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [**muhasabah-daily**](https://github.com/rikiafilafwork/muhasabah-daily) | Daily self-reflection (muhasabah) app | TypeScript |
-| [**vue3-todo-app**](https://github.com/rikiafilafwork/vue3-todo-app) | Todo app built with the Vue 3 Composition API | Vue 3 |
-| [**pomodoro-timer**](https://github.com/rikiafilafwork/pomodoro-timer) | Pomodoro focus timer | JavaScript |
+| [**Muhasabah Daily**](https://github.com/rikiafilafwork/muhasabah-daily) | An open-source, self-hosted productivity app for Muslims. Schedule, to-dos, habits, goals, focus timer, dhikr, Quran memorization, journal, and finances, all arranged around the day's prayer times. Works offline, with push reminders and a WCAG 2.1 AA audit on every page. | TypeScript, Vue 3, NestJS, PWA |
+| **Rikuna** | A multi-tenant management system for private tutoring centers. Curriculum, classes, schedules and attendance, monthly invoices with payment confirmation, expenses, finance reports, tutor payroll, and WhatsApp and email notifications, with separate views for owners, tutors, parents, and students. *Private repository, demo available on request.* | Vue 3, Element Plus, NestJS, TypeORM, PostgreSQL, RabbitMQ |
+| [**Personal Finance**](https://github.com/rikiafilafwork/personal-finance) | A personal finance and budget planner across web and mobile. Accounts, transfers, monthly plans built from templates with checklists and envelopes, plan versus actual by category, CSV import with duplicate detection, and reports. Balances are reconciled so they never drift. | Laravel, MySQL, React, TanStack Query, React Native (Expo) |
 
 > 🔒 Most of my professional work (fullstack web apps, event platforms, admin dashboards with role management) lives in private repositories. Happy to walk through it on a call.
 
